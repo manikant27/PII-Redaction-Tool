@@ -1,0 +1,2176 @@
+{
+  "entities": [
+    {
+      "text": "Bhandary Metal Extrusion Private Limited",
+      "type": "COMPANY",
+      "start": 695,
+      "end": 735
+    },
+    {
+      "text": "Bhandary Metal Extrusion Private Limited",
+      "type": "COMPANY",
+      "start": 967,
+      "end": 1007
+    },
+    {
+      "text": "KSH International Private Limited",
+      "type": "COMPANY",
+      "start": 1013,
+      "end": 1046
+    },
+    {
+      "text": "KSH International Limited",
+      "type": "COMPANY",
+      "start": 2180,
+      "end": 2205
+    },
+    {
+      "text": "11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501, Maharashtra, India",
+      "type": "ADDRESS",
+      "start": 2567,
+      "end": 2663
+    },
+    {
+      "text": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045, Maharashtra, India",
+      "type": "ADDRESS",
+      "start": 2683,
+      "end": 2782
+    },
+    {
+      "text": "Sarthak Malvadkar",
+      "type": "PERSON",
+      "start": 2800,
+      "end": 2817
+    },
+    {
+      "text": "cs.connect@kshinternational.com",
+      "type": "EMAIL",
+      "start": 2899,
+      "end": 2930
+    },
+    {
+      "text": "KSH International Limited",
+      "type": "COMPANY",
+      "start": 4617,
+      "end": 4642
+    },
+    {
+      "text": "Advisory Private Limited",
+      "type": "COMPANY",
+      "start": 14263,
+      "end": 14287
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 15133,
+      "end": 15153
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 24979,
+      "end": 24999
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 25712,
+      "end": 25732
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 26323,
+      "end": 26343
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 26391,
+      "end": 26411
+    },
+    {
+      "text": "Kushal Subbayya Hegde",
+      "type": "PERSON",
+      "start": 28966,
+      "end": 28987
+    },
+    {
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "type": "COMPANY",
+      "start": 29214,
+      "end": 29257
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 29664,
+      "end": 29684
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 30061,
+      "end": 30081
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 30898,
+      "end": 30918
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 31051,
+      "end": 31071
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 37509,
+      "end": 37529
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 37710,
+      "end": 37730
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 38458,
+      "end": 38468
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 38936,
+      "end": 38946
+    },
+    {
+      "text": "Selling Shareholders\nThe",
+      "type": "PERSON",
+      "start": 39333,
+      "end": 39357
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 39437,
+      "end": 39457
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 39711,
+      "end": 39721
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 39840,
+      "end": 39860
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 39996,
+      "end": 40016
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 40258,
+      "end": 40278
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 40488,
+      "end": 40498
+    },
+    {
+      "text": "Advisory Private Limited",
+      "type": "COMPANY",
+      "start": 46436,
+      "end": 46460
+    },
+    {
+      "text": "Bharat Bijlee Limited",
+      "type": "COMPANY",
+      "start": 48376,
+      "end": 48397
+    },
+    {
+      "text": "Industrial Solutions Limited",
+      "type": "COMPANY",
+      "start": 48412,
+      "end": 48440
+    },
+    {
+      "text": "Switchgear Limited",
+      "type": "COMPANY",
+      "start": 48465,
+      "end": 48483
+    },
+    {
+      "text": "Nidec Industrial Automation India Private Limited",
+      "type": "COMPANY",
+      "start": 48518,
+      "end": 48567
+    },
+    {
+      "text": "Elantas Beck India Limited",
+      "type": "COMPANY",
+      "start": 53804,
+      "end": 53830
+    },
+    {
+      "text": "Hindalco Industries Limited",
+      "type": "COMPANY",
+      "start": 53832,
+      "end": 53859
+    },
+    {
+      "text": "Savli Copper Products Private Limited",
+      "type": "COMPANY",
+      "start": 53881,
+      "end": 53918
+    },
+    {
+      "text": "Vedanta Limited",
+      "type": "COMPANY",
+      "start": 53946,
+      "end": 53961
+    },
+    {
+      "text": "KSH International Private Limited",
+      "type": "COMPANY",
+      "start": 88521,
+      "end": 88554
+    },
+    {
+      "text": "Bhandary Metal Extrusion Private Limited",
+      "type": "COMPANY",
+      "start": 93753,
+      "end": 93793
+    },
+    {
+      "text": "KSH International Private Limited",
+      "type": "COMPANY",
+      "start": 93799,
+      "end": 93832
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 94475,
+      "end": 94495
+    },
+    {
+      "text": "Co LLP",
+      "type": "COMPANY",
+      "start": 94945,
+      "end": 94951
+    },
+    {
+      "text": "Advisory Private Limited",
+      "type": "COMPANY",
+      "start": 97019,
+      "end": 97043
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 117896,
+      "end": 117916
+    },
+    {
+      "text": "Care Ratings Limited",
+      "type": "COMPANY",
+      "start": 131643,
+      "end": 131663
+    },
+    {
+      "text": "Kushal Subbayya Hegde",
+      "type": "PERSON",
+      "start": 146149,
+      "end": 146170
+    },
+    {
+      "text": "Dinesh Hirachand Munot",
+      "type": "PERSON",
+      "start": 151024,
+      "end": 151046
+    },
+    {
+      "text": "Waterloo Motors Private Limited",
+      "type": "COMPANY",
+      "start": 155585,
+      "end": 155616
+    },
+    {
+      "text": "KSH Project Management Services Private Limited",
+      "type": "COMPANY",
+      "start": 155623,
+      "end": 155670
+    },
+    {
+      "text": "Private Limited",
+      "type": "COMPANY",
+      "start": 155695,
+      "end": 155710
+    },
+    {
+      "text": "KSH Infra Park VI Private Limited",
+      "type": "COMPANY",
+      "start": 155717,
+      "end": 155750
+    },
+    {
+      "text": "KSH Distriparks Private Limited",
+      "type": "COMPANY",
+      "start": 155756,
+      "end": 155787
+    },
+    {
+      "text": "KSH Integrated Logistics Private Limited",
+      "type": "COMPANY",
+      "start": 155794,
+      "end": 155834
+    },
+    {
+      "text": "Electricals Private Limited",
+      "type": "COMPANY",
+      "start": 155860,
+      "end": 155887
+    },
+    {
+      "text": "Waterloo Industrial Park I Private Limited",
+      "type": "COMPANY",
+      "start": 155896,
+      "end": 155938
+    },
+    {
+      "text": "Waterloo Industrial Park II Private Limited",
+      "type": "COMPANY",
+      "start": 155945,
+      "end": 155988
+    },
+    {
+      "text": "Waterloo Industrial Park III Private Limited",
+      "type": "COMPANY",
+      "start": 155994,
+      "end": 156038
+    },
+    {
+      "text": "Waterloo Industrial Park IV Private Limited",
+      "type": "COMPANY",
+      "start": 156045,
+      "end": 156088
+    },
+    {
+      "text": "Waterloo Industrial Park V Private Limited",
+      "type": "COMPANY",
+      "start": 156096,
+      "end": 156138
+    },
+    {
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "type": "COMPANY",
+      "start": 156147,
+      "end": 156190
+    },
+    {
+      "text": "Waterloo Industrial Park VIII Private Limited",
+      "type": "COMPANY",
+      "start": 156198,
+      "end": 156243
+    },
+    {
+      "text": "Waterloo Industrial Park IX Private Limited",
+      "type": "COMPANY",
+      "start": 156250,
+      "end": 156293
+    },
+    {
+      "text": "Waterloo Industrial Park IX B Private Limited",
+      "type": "COMPANY",
+      "start": 156301,
+      "end": 156346
+    },
+    {
+      "text": "Waterloo Industrial Park IX A Private Limited",
+      "type": "COMPANY",
+      "start": 156355,
+      "end": 156400
+    },
+    {
+      "text": "KSH Infra Park IV Private Limited",
+      "type": "COMPANY",
+      "start": 156414,
+      "end": 156447
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 177444,
+      "end": 177464
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 177591,
+      "end": 177611
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 177626,
+      "end": 177646
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 178348,
+      "end": 178368
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 178530,
+      "end": 178550
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 178647,
+      "end": 178667
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 178808,
+      "end": 178828
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 178863,
+      "end": 178883
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 178994,
+      "end": 179014
+    },
+    {
+      "text": "Company KSH International Limited",
+      "type": "COMPANY",
+      "start": 183778,
+      "end": 183811
+    },
+    {
+      "text": "Company KSH International Limited",
+      "type": "COMPANY",
+      "start": 184069,
+      "end": 184102
+    },
+    {
+      "text": "Sarthak.malvadkar@kshinterantional.com",
+      "type": "EMAIL",
+      "start": 185201,
+      "end": 185239
+    },
+    {
+      "text": "Anchor Investor.\nBook Running Lead Managers\nNuvama Wealth Management Limited",
+      "type": "COMPANY",
+      "start": 187437,
+      "end": 187513
+    },
+    {
+      "text": "ksh.ipo@nuvama.com",
+      "type": "EMAIL",
+      "start": 187671,
+      "end": 187689
+    },
+    {
+      "text": "customerservice.mb@nuvama.com",
+      "type": "EMAIL",
+      "start": 187741,
+      "end": 187770
+    },
+    {
+      "text": "ICICI Securities Limited",
+      "type": "COMPANY",
+      "start": 187851,
+      "end": 187875
+    },
+    {
+      "text": "ksh@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 188002,
+      "end": 188025
+    },
+    {
+      "text": "customercare@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 188086,
+      "end": 188118
+    },
+    {
+      "text": "Syndicate Members\nNuvama Wealth Management Limited",
+      "type": "COMPANY",
+      "start": 188372,
+      "end": 188422
+    },
+    {
+      "text": "ksh.ipo@nuvama.com",
+      "type": "EMAIL",
+      "start": 188579,
+      "end": 188597
+    },
+    {
+      "text": "prakash.boricha@nuvama.com",
+      "type": "EMAIL",
+      "start": 188599,
+      "end": 188625
+    },
+    {
+      "text": "sheetal.parab@nuvama.com",
+      "type": "EMAIL",
+      "start": 188631,
+      "end": 188655
+    },
+    {
+      "text": "Prakash Boricha\nSEBI Registration Number",
+      "type": "PERSON",
+      "start": 188696,
+      "end": 188736
+    },
+    {
+      "text": "ICICI Securities Limited",
+      "type": "COMPANY",
+      "start": 188751,
+      "end": 188775
+    },
+    {
+      "text": "ksh@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 188902,
+      "end": 188925
+    },
+    {
+      "text": "customercare@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 188986,
+      "end": 189018
+    },
+    {
+      "text": "ipo@trilegal.com",
+      "type": "EMAIL",
+      "start": 189281,
+      "end": 189297
+    },
+    {
+      "text": "Offer\nMUFG Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 189343,
+      "end": 189382
+    },
+    {
+      "text": "Formerly Link Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 189384,
+      "end": 189426
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 189557,
+      "end": 189594
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 189622,
+      "end": 189659
+    },
+    {
+      "text": "Shanti Gopalkrishnan SEBI Registration No",
+      "type": "PERSON",
+      "start": 189706,
+      "end": 189747
+    },
+    {
+      "text": "Offer Escrow Collection Bank HDFC Bank Limited\nHDFC Bank Limited",
+      "type": "COMPANY",
+      "start": 189901,
+      "end": 189965
+    },
+    {
+      "text": "siddharth.jadhav@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 190188,
+      "end": 190217
+    },
+    {
+      "text": "sachin.gawade@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 190219,
+      "end": 190245
+    },
+    {
+      "text": "eric.bacha@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 190246,
+      "end": 190269
+    },
+    {
+      "text": "tushar.gavankar@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 190271,
+      "end": 190299
+    },
+    {
+      "text": "pravin.teli2@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 190305,
+      "end": 190330
+    },
+    {
+      "text": "Eric Bacha",
+      "type": "PERSON",
+      "start": 190373,
+      "end": 190383
+    },
+    {
+      "text": "Public Offer Account Bank\nICICI Bank Limited",
+      "type": "COMPANY",
+      "start": 190509,
+      "end": 190553
+    },
+    {
+      "text": "Ipocmg@icicibank.com",
+      "type": "EMAIL",
+      "start": 190689,
+      "end": 190709
+    },
+    {
+      "text": "Varun Badai\nSEBI Registration No",
+      "type": "PERSON",
+      "start": 190753,
+      "end": 190785
+    },
+    {
+      "text": "HDFC Bank Limited\nHDFC Bank Limited",
+      "type": "COMPANY",
+      "start": 190827,
+      "end": 190862
+    },
+    {
+      "text": "siddharth.jadhav@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 191085,
+      "end": 191114
+    },
+    {
+      "text": "sachin.gawade@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 191116,
+      "end": 191142
+    },
+    {
+      "text": "eric.bacha@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 191143,
+      "end": 191166
+    },
+    {
+      "text": "tushar.gavankar@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 191168,
+      "end": 191196
+    },
+    {
+      "text": "pravin.teli2@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 191202,
+      "end": 191227
+    },
+    {
+      "text": "Eric Bacha",
+      "type": "PERSON",
+      "start": 191270,
+      "end": 191280
+    },
+    {
+      "text": "Sponsor Banks\nICICI Bank Limited",
+      "type": "COMPANY",
+      "start": 191406,
+      "end": 191438
+    },
+    {
+      "text": "Ipocmg@icicibank.com",
+      "type": "EMAIL",
+      "start": 191574,
+      "end": 191594
+    },
+    {
+      "text": "Varun Badai\nSEBI Registration No",
+      "type": "PERSON",
+      "start": 191638,
+      "end": 191670
+    },
+    {
+      "text": "HDFC Bank Limited\nHDFC Bank Limited",
+      "type": "COMPANY",
+      "start": 191712,
+      "end": 191747
+    },
+    {
+      "text": "siddharth.jadhav@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 191970,
+      "end": 191999
+    },
+    {
+      "text": "sachin.gawade@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 192001,
+      "end": 192027
+    },
+    {
+      "text": "eric.bacha@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 192028,
+      "end": 192051
+    },
+    {
+      "text": "tushar.gavankar@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 192053,
+      "end": 192081
+    },
+    {
+      "text": "pravin.teli2@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 192087,
+      "end": 192112
+    },
+    {
+      "text": "Eric Bacha",
+      "type": "PERSON",
+      "start": 192155,
+      "end": 192165
+    },
+    {
+      "text": "Co. LLP",
+      "type": "COMPANY",
+      "start": 197548,
+      "end": 197555
+    },
+    {
+      "text": "parag.pansare@kirtanepandit.com",
+      "type": "EMAIL",
+      "start": 198175,
+      "end": 198206
+    },
+    {
+      "text": "Hitesh Ramani\nWebsite",
+      "type": "PERSON",
+      "start": 198641,
+      "end": 198662
+    },
+    {
+      "text": "hitesh.ramani@citi.com",
+      "type": "EMAIL",
+      "start": 198709,
+      "end": 198731
+    },
+    {
+      "text": "Chitra Raste Website",
+      "type": "PERSON",
+      "start": 198946,
+      "end": 198966
+    },
+    {
+      "text": "pro@eximbankindia.in",
+      "type": "EMAIL",
+      "start": 198997,
+      "end": 199017
+    },
+    {
+      "text": "IndusInd Bank Limited",
+      "type": "COMPANY",
+      "start": 199018,
+      "end": 199039
+    },
+    {
+      "text": "Sharmila Joshi Website",
+      "type": "PERSON",
+      "start": 199153,
+      "end": 199175
+    },
+    {
+      "text": "sharmila.joshi@indusind.com",
+      "type": "EMAIL",
+      "start": 199202,
+      "end": 199229
+    },
+    {
+      "text": "ICICI Bank Limited",
+      "type": "COMPANY",
+      "start": 199230,
+      "end": 199248
+    },
+    {
+      "text": "8879770456",
+      "type": "PHONE",
+      "start": 199401,
+      "end": 199411
+    },
+    {
+      "text": "Cherag Gyara Website",
+      "type": "PERSON",
+      "start": 199428,
+      "end": 199448
+    },
+    {
+      "text": "cherag.gyara@icicibank.com",
+      "type": "EMAIL",
+      "start": 199475,
+      "end": 199501
+    },
+    {
+      "text": "HDFC Bank Limited",
+      "type": "COMPANY",
+      "start": 199502,
+      "end": 199519
+    },
+    {
+      "text": "Manisha Shukla Website",
+      "type": "PERSON",
+      "start": 199643,
+      "end": 199665
+    },
+    {
+      "text": "manisha.shukla@hdfcbank.com",
+      "type": "EMAIL",
+      "start": 199691,
+      "end": 199718
+    },
+    {
+      "text": "Tushar Wakhele Website",
+      "type": "PERSON",
+      "start": 199887,
+      "end": 199909
+    },
+    {
+      "text": "rm6.ifbpune@sbi.co.in",
+      "type": "EMAIL",
+      "start": 199932,
+      "end": 199953
+    },
+    {
+      "text": "The Federal Bank Limited",
+      "type": "COMPANY",
+      "start": 199954,
+      "end": 199978
+    },
+    {
+      "text": "Ashish Mathew Pulloor\nWebsite",
+      "type": "PERSON",
+      "start": 200124,
+      "end": 200153
+    },
+    {
+      "text": "ashishmp@federalbank.co.in",
+      "type": "EMAIL",
+      "start": 200184,
+      "end": 200210
+    },
+    {
+      "text": "Bajaj Finance Limited",
+      "type": "COMPANY",
+      "start": 200211,
+      "end": 200232
+    },
+    {
+      "text": "Anand Soni Website",
+      "type": "PERSON",
+      "start": 200342,
+      "end": 200360
+    },
+    {
+      "text": "anand.soni@bajajfinserv.in",
+      "type": "EMAIL",
+      "start": 200390,
+      "end": 200416
+    },
+    {
+      "text": "CARE Ratings Limited",
+      "type": "COMPANY",
+      "start": 200778,
+      "end": 200798
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 205702,
+      "end": 205722
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 205986,
+      "end": 206006
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 206954,
+      "end": 206974
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 209593,
+      "end": 209613
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 209775,
+      "end": 209795
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 209904,
+      "end": 209924
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 210027,
+      "end": 210047
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 210390,
+      "end": 210410
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 210648,
+      "end": 210668
+    },
+    {
+      "text": "cs.connect@kshinternational.com",
+      "type": "EMAIL",
+      "start": 211238,
+      "end": 211269
+    },
+    {
+      "text": "cs.connect@kshinternational.com",
+      "type": "EMAIL",
+      "start": 211306,
+      "end": 211337
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 216846,
+      "end": 216856
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 217095,
+      "end": 217115
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 217213,
+      "end": 217223
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 217462,
+      "end": 217482
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 217580,
+      "end": 217590
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 217829,
+      "end": 217849
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 217947,
+      "end": 217957
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 218196,
+      "end": 218216
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 218314,
+      "end": 218324
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 218563,
+      "end": 218583
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 218681,
+      "end": 218691
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 218930,
+      "end": 218950
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 219048,
+      "end": 219058
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 219297,
+      "end": 219317
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 232376,
+      "end": 232396
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 232847,
+      "end": 232867
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 233845,
+      "end": 233865
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 234316,
+      "end": 234336
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 235314,
+      "end": 235334
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 235785,
+      "end": 235805
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 236783,
+      "end": 236803
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 237254,
+      "end": 237274
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 238252,
+      "end": 238272
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 238723,
+      "end": 238743
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 239721,
+      "end": 239741
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 240192,
+      "end": 240212
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 241190,
+      "end": 241210
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 241661,
+      "end": 241681
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 242659,
+      "end": 242679
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 243130,
+      "end": 243150
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 244128,
+      "end": 244148
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 244599,
+      "end": 244619
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 245066,
+      "end": 245077
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 245117,
+      "end": 245130
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 245346,
+      "end": 245357
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 245397,
+      "end": 245410
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 245626,
+      "end": 245637
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 245677,
+      "end": 245690
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 245906,
+      "end": 245917
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 245957,
+      "end": 245970
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 246186,
+      "end": 246197
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 246237,
+      "end": 246250
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 246466,
+      "end": 246477
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 246517,
+      "end": 246530
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 246746,
+      "end": 246757
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 246797,
+      "end": 246810
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 247026,
+      "end": 247037
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 247077,
+      "end": 247090
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 247306,
+      "end": 247317
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 247357,
+      "end": 247370
+    },
+    {
+      "text": "CONTACT PERSON\nEMAIL AND TELEPHONE\nEMAIL AND TELEPHONE\n\n\nNuvama\tWealth Management Limited",
+      "type": "COMPANY",
+      "start": 247920,
+      "end": 248009
+    },
+    {
+      "text": "Nuvama\tWealth Management Limited",
+      "type": "COMPANY",
+      "start": 248010,
+      "end": 248042
+    },
+    {
+      "text": "ksh.ipo@nuvama.com",
+      "type": "EMAIL",
+      "start": 248162,
+      "end": 248180
+    },
+    {
+      "text": "ksh.ipo@nuvama.com",
+      "type": "EMAIL",
+      "start": 248216,
+      "end": 248234
+    },
+    {
+      "text": "ICICI\tSecurities Limited\n\nICICI\tSecurities Limited",
+      "type": "COMPANY",
+      "start": 248266,
+      "end": 248316
+    },
+    {
+      "text": "ksh@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 248449,
+      "end": 248472
+    },
+    {
+      "text": "ksh@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 248509,
+      "end": 248532
+    },
+    {
+      "text": "AND EMAIL\nTELEPHONE AND EMAIL\nTELEPHONE AND EMAIL\nMUFG Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 248875,
+      "end": 248958
+    },
+    {
+      "text": "Formerly Link Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 248960,
+      "end": 249002
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 249081,
+      "end": 249118
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 249154,
+      "end": 249191
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 249227,
+      "end": 249264
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 249300,
+      "end": 249337
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 249373,
+      "end": 249410
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 249446,
+      "end": 249483
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 319189,
+      "end": 319209
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 319660,
+      "end": 319680
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 320659,
+      "end": 320679
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 321130,
+      "end": 321150
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 322129,
+      "end": 322149
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 322600,
+      "end": 322620
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 323599,
+      "end": 323619
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 324070,
+      "end": 324090
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 325069,
+      "end": 325089
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 325540,
+      "end": 325560
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 326539,
+      "end": 326559
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 327010,
+      "end": 327030
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 328009,
+      "end": 328029
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 328480,
+      "end": 328500
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 329479,
+      "end": 329499
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 329950,
+      "end": 329970
+    },
+    {
+      "text": "REGISTRAR TO THE OFFER\nREGISTRAR TO THE OFFER\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNuvama Wealth Management Limited",
+      "type": "COMPANY",
+      "start": 336629,
+      "end": 336723
+    },
+    {
+      "text": "ksh.ipo@nuvama.com",
+      "type": "EMAIL",
+      "start": 336878,
+      "end": 336896
+    },
+    {
+      "text": "customerservice.mb@nuvama.com",
+      "type": "EMAIL",
+      "start": 336947,
+      "end": 336976
+    },
+    {
+      "text": "Lokesh Shah",
+      "type": "PERSON",
+      "start": 336993,
+      "end": 337004
+    },
+    {
+      "text": "Nuvama Wealth Management Limited",
+      "type": "COMPANY",
+      "start": 337060,
+      "end": 337092
+    },
+    {
+      "text": "ksh.ipo@nuvama.com",
+      "type": "EMAIL",
+      "start": 337247,
+      "end": 337265
+    },
+    {
+      "text": "customerservice.mb@nuvama.com",
+      "type": "EMAIL",
+      "start": 337316,
+      "end": 337345
+    },
+    {
+      "text": "Lokesh Shah",
+      "type": "PERSON",
+      "start": 337362,
+      "end": 337373
+    },
+    {
+      "text": "ICICI Securities Limited",
+      "type": "COMPANY",
+      "start": 337429,
+      "end": 337453
+    },
+    {
+      "text": "ksh@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 337575,
+      "end": 337598
+    },
+    {
+      "text": "customercare@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 337658,
+      "end": 337690
+    },
+    {
+      "text": "Kishan Rastogi",
+      "type": "PERSON",
+      "start": 337707,
+      "end": 337721
+    },
+    {
+      "text": "ICICI Securities Limited",
+      "type": "COMPANY",
+      "start": 337775,
+      "end": 337799
+    },
+    {
+      "text": "ksh@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 337921,
+      "end": 337944
+    },
+    {
+      "text": "customercare@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 338004,
+      "end": 338036
+    },
+    {
+      "text": "Kishan Rastogi",
+      "type": "PERSON",
+      "start": 338053,
+      "end": 338067
+    },
+    {
+      "text": "ICICI Securities Limited",
+      "type": "COMPANY",
+      "start": 338121,
+      "end": 338145
+    },
+    {
+      "text": "ksh@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 338267,
+      "end": 338290
+    },
+    {
+      "text": "customercare@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 338350,
+      "end": 338382
+    },
+    {
+      "text": "Kishan Rastogi",
+      "type": "PERSON",
+      "start": 338399,
+      "end": 338413
+    },
+    {
+      "text": "ICICI Securities Limited",
+      "type": "COMPANY",
+      "start": 338467,
+      "end": 338491
+    },
+    {
+      "text": "ksh@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 338613,
+      "end": 338636
+    },
+    {
+      "text": "customercare@icicisecurities.com",
+      "type": "EMAIL",
+      "start": 338696,
+      "end": 338728
+    },
+    {
+      "text": "Kishan Rastogi",
+      "type": "PERSON",
+      "start": 338745,
+      "end": 338759
+    },
+    {
+      "text": "MUFG Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 338813,
+      "end": 338846
+    },
+    {
+      "text": "Formerly Link Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 338848,
+      "end": 338890
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 339017,
+      "end": 339054
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 339112,
+      "end": 339149
+    },
+    {
+      "text": "Shanti Gopalkrishnan\nSEBI Registration Number",
+      "type": "PERSON",
+      "start": 339166,
+      "end": 339211
+    },
+    {
+      "text": "MUFG Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 339226,
+      "end": 339259
+    },
+    {
+      "text": "Formerly Link Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 339261,
+      "end": 339303
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 339430,
+      "end": 339467
+    },
+    {
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "type": "EMAIL",
+      "start": 339525,
+      "end": 339562
+    },
+    {
+      "text": "Shanti Gopalkrishnan\nSEBI Registration Number",
+      "type": "PERSON",
+      "start": 339579,
+      "end": 339624
+    },
+    {
+      "text": "Company\nKSH International Limited",
+      "type": "COMPANY",
+      "start": 340021,
+      "end": 340054
+    },
+    {
+      "text": "Pandit LLP",
+      "type": "COMPANY",
+      "start": 340697,
+      "end": 340707
+    },
+    {
+      "text": "Advisory Private Limited",
+      "type": "COMPANY",
+      "start": 341349,
+      "end": 341373
+    },
+    {
+      "text": "Advisory Private Limited",
+      "type": "COMPANY",
+      "start": 341526,
+      "end": 341550
+    },
+    {
+      "text": "Kushal Subbayya Hegde",
+      "type": "PERSON",
+      "start": 341890,
+      "end": 341911
+    },
+    {
+      "text": "Sandesh Bhagwat",
+      "type": "PERSON",
+      "start": 342067,
+      "end": 342082
+    },
+    {
+      "text": "Amod Joshi",
+      "type": "PERSON",
+      "start": 342266,
+      "end": 342276
+    },
+    {
+      "text": "Sarthak Malvadkar",
+      "type": "PERSON",
+      "start": 342493,
+      "end": 342510
+    },
+    {
+      "text": "India\nCorporate Promoter\nWaterloo Industrial Park VI Private Limited",
+      "type": "COMPANY",
+      "start": 342839,
+      "end": 342907
+    },
+    {
+      "text": "Waterloo Motors Private Limited",
+      "type": "COMPANY",
+      "start": 343988,
+      "end": 344019
+    },
+    {
+      "text": "KSH Project Management Services Private Limited",
+      "type": "COMPANY",
+      "start": 344021,
+      "end": 344068
+    },
+    {
+      "text": "Private Limited",
+      "type": "COMPANY",
+      "start": 344087,
+      "end": 344102
+    },
+    {
+      "text": "KSH Infra Park VI Private Limited",
+      "type": "COMPANY",
+      "start": 344104,
+      "end": 344137
+    },
+    {
+      "text": "KSH Distriparks Private Limited",
+      "type": "COMPANY",
+      "start": 344139,
+      "end": 344170
+    },
+    {
+      "text": "KSH Integrated Logistics Private Limited",
+      "type": "COMPANY",
+      "start": 344172,
+      "end": 344212
+    },
+    {
+      "text": "Electricals Private Limited",
+      "type": "COMPANY",
+      "start": 344232,
+      "end": 344259
+    },
+    {
+      "text": "Waterloo Industrial Park I Private Limited",
+      "type": "COMPANY",
+      "start": 344261,
+      "end": 344303
+    },
+    {
+      "text": "Waterloo Industrial Park II Private Limited",
+      "type": "COMPANY",
+      "start": 344305,
+      "end": 344348
+    },
+    {
+      "text": "Waterloo Industrial Park III Private Limited",
+      "type": "COMPANY",
+      "start": 344350,
+      "end": 344394
+    },
+    {
+      "text": "Waterloo Industrial Park IV Private Limited",
+      "type": "COMPANY",
+      "start": 344396,
+      "end": 344439
+    },
+    {
+      "text": "Waterloo Industrial Park V Private Limited",
+      "type": "COMPANY",
+      "start": 344441,
+      "end": 344483
+    },
+    {
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "type": "COMPANY",
+      "start": 344485,
+      "end": 344528
+    },
+    {
+      "text": "Waterloo Industrial Park VIII Private Limited",
+      "type": "COMPANY",
+      "start": 344530,
+      "end": 344575
+    },
+    {
+      "text": "Waterloo Industrial Park IX Private Limited",
+      "type": "COMPANY",
+      "start": 344577,
+      "end": 344620
+    },
+    {
+      "text": "Waterloo Industrial Park IX B Private Limited",
+      "type": "COMPANY",
+      "start": 344622,
+      "end": 344667
+    },
+    {
+      "text": "Waterloo Industrial Park IX A Private\nLimited",
+      "type": "COMPANY",
+      "start": 344669,
+      "end": 344714
+    },
+    {
+      "text": "KSH Infra Park IV Private Limited",
+      "type": "COMPANY",
+      "start": 344720,
+      "end": 344753
+    },
+    {
+      "text": "Advisory Private Limited",
+      "type": "COMPANY",
+      "start": 345166,
+      "end": 345190
+    },
+    {
+      "text": "Rajesh Kushal Hegde",
+      "type": "PERSON",
+      "start": 345780,
+      "end": 345799
+    },
+    {
+      "text": "Group\nPersons",
+      "type": "PERSON",
+      "start": 347053,
+      "end": 347066
+    },
+    {
+      "text": "Kushal Subbayya Hegde",
+      "type": "PERSON",
+      "start": 347287,
+      "end": 347308
+    },
+    {
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "type": "COMPANY",
+      "start": 347538,
+      "end": 347581
+    },
+    {
+      "text": "Selling Shareholders\nKushal Subbayya Hegde",
+      "type": "PERSON",
+      "start": 347591,
+      "end": 347633
+    },
+    {
+      "text": "Trusts\nDhaulagiri Family Trust",
+      "type": "PERSON",
+      "start": 347708,
+      "end": 347738
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 351953,
+      "end": 351973
+    },
+    {
+      "text": "Nuvama Wealth Management Limited",
+      "type": "COMPANY",
+      "start": 360682,
+      "end": 360714
+    },
+    {
+      "text": "ICICI Securities Limited",
+      "type": "COMPANY",
+      "start": 360719,
+      "end": 360743
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 361815,
+      "end": 361835
+    },
+    {
+      "text": "HDFC Bank Limited",
+      "type": "COMPANY",
+      "start": 366851,
+      "end": 366868
+    },
+    {
+      "text": "Fresh Issue\nICICI Securities\nICICI Securities Limited",
+      "type": "COMPANY",
+      "start": 368259,
+      "end": 368312
+    },
+    {
+      "text": "CARE Ratings Limited",
+      "type": "COMPANY",
+      "start": 368574,
+      "end": 368594
+    },
+    {
+      "text": "FVCIs\nNuvama\nNuvama Wealth Management Limited",
+      "type": "COMPANY",
+      "start": 370527,
+      "end": 370572
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 371117,
+      "end": 371137
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 372705,
+      "end": 372725
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 372981,
+      "end": 373001
+    },
+    {
+      "text": "ICICI Bank Limited",
+      "type": "COMPANY",
+      "start": 374878,
+      "end": 374896
+    },
+    {
+      "text": "HDFC Bank Limited",
+      "type": "COMPANY",
+      "start": 376872,
+      "end": 376889
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 377515,
+      "end": 377535
+    },
+    {
+      "text": "Offer\nMUFG Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 377690,
+      "end": 377729
+    },
+    {
+      "text": "Formerly Link Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 377731,
+      "end": 377773
+    },
+    {
+      "text": "MUFG Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 379630,
+      "end": 379663
+    },
+    {
+      "text": "Formerly Link Intime India Private Limited",
+      "type": "COMPANY",
+      "start": 379665,
+      "end": 379707
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 379816,
+      "end": 379836
+    },
+    {
+      "text": "HDFC Bank Limited",
+      "type": "COMPANY",
+      "start": 380654,
+      "end": 380671
+    },
+    {
+      "text": "ICICI Bank Limited",
+      "type": "COMPANY",
+      "start": 380676,
+      "end": 380694
+    },
+    {
+      "text": "BSE Limited",
+      "type": "COMPANY",
+      "start": 380725,
+      "end": 380736
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 380768,
+      "end": 380781
+    },
+    {
+      "text": "Selling\nShareholders",
+      "type": "PERSON",
+      "start": 380918,
+      "end": 380938
+    },
+    {
+      "text": "Nuvama Wealth Management Limited",
+      "type": "COMPANY",
+      "start": 381290,
+      "end": 381322
+    },
+    {
+      "text": "ICICI Securities Limited",
+      "type": "COMPANY",
+      "start": 381327,
+      "end": 381351
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 381723,
+      "end": 381743
+    },
+    {
+      "text": "BSE\nBSE Limited",
+      "type": "COMPANY",
+      "start": 385266,
+      "end": 385281
+    },
+    {
+      "text": "NSDL\nNational Securities Depository Limited",
+      "type": "COMPANY",
+      "start": 389970,
+      "end": 390013
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 390045,
+      "end": 390058
+    },
+    {
+      "text": "Utthaan Mahabhiyan Yojana\nPV\nPhoto Voltaic\nPWIL\nPrecision Wires India Limited",
+      "type": "COMPANY",
+      "start": 395259,
+      "end": 395336
+    },
+    {
+      "text": "India Limited",
+      "type": "COMPANY",
+      "start": 395729,
+      "end": 395742
+    },
+    {
+      "text": "Promoters\nPromoters\nPromoters",
+      "type": "PERSON",
+      "start": 400968,
+      "end": 400997
+    },
+    {
+      "text": "Group\nPromoter Group\nPromoter Group",
+      "type": "PERSON",
+      "start": 401571,
+      "end": 401606
+    },
+    {
+      "text": "Promoters\nPromoters\nPromoters\nPromoters\nKushal",
+      "type": "PERSON",
+      "start": 402602,
+      "end": 402648
+    },
+    {
+      "text": "Group\nPromoter Group\nPromoter Group",
+      "type": "PERSON",
+      "start": 404034,
+      "end": 404069
+    },
+    {
+      "text": "Group\nPromoter Group\nMaithili\tRajesh",
+      "type": "PERSON",
+      "start": 404079,
+      "end": 404115
+    },
+    {
+      "text": "Shareholders\nMalabar India Fund Limited",
+      "type": "COMPANY",
+      "start": 404450,
+      "end": 404489
+    },
+    {
+      "text": "KSH\nDistriparks\nPrivate Limited",
+      "type": "COMPANY",
+      "start": 412936,
+      "end": 412967
+    },
+    {
+      "text": "Private\nLimited",
+      "type": "COMPANY",
+      "start": 413167,
+      "end": 413182
+    },
+    {
+      "text": "Promoters\nPromoters\nPromoters\nPromoters\nKushal",
+      "type": "PERSON",
+      "start": 415610,
+      "end": 415656
+    },
+    {
+      "text": "Group\nPromoter Group\nPromoter Group",
+      "type": "PERSON",
+      "start": 416270,
+      "end": 416305
+    },
+    {
+      "text": "Group\nPromoter Group\nMaithili Rajesh",
+      "type": "PERSON",
+      "start": 416315,
+      "end": 416351
+    },
+    {
+      "text": "Investment Private Limited",
+      "type": "COMPANY",
+      "start": 425920,
+      "end": 425946
+    },
+    {
+      "text": "Investment Private Limited",
+      "type": "COMPANY",
+      "start": 426217,
+      "end": 426243
+    },
+    {
+      "text": "Selling Shareholders",
+      "type": "PERSON",
+      "start": 443292,
+      "end": 443312
+    },
+    {
+      "text": "HDFC Limited",
+      "type": "COMPANY",
+      "start": 443835,
+      "end": 443847
+    },
+    {
+      "text": "parag.pansare@kirtanepandit.com",
+      "type": "EMAIL",
+      "start": 443902,
+      "end": 443933
+    },
+    {
+      "text": "hingnetare@gmail.com",
+      "type": "EMAIL",
+      "start": 444213,
+      "end": 444233
+    }
+  ]
+}
